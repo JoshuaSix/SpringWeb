@@ -1,0 +1,16 @@
+
+
+
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+  <body>
+    <h2> We made it Josh! </h2>
+    <h2 th:text="${alien}" > ${alien} </h2>
+
+    <p th:text="'Trust me,'+ ${testRun} +'can kill! '">
+        Trust me, ${testRun} can kill!
+    </p>
+  </body>
+</html>
