@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: test
+
+  mvc:
+    view:
+      prefix: /views/
+      suffix: .jsp
